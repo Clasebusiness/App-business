@@ -2,7 +2,7 @@
 'use strict';
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = 'bai-pwa-' + SCOPE.pathname + '-';
-const CACHE_NAME = CACHE_PREFIX + 'cbc8fb4b6b82';
+const CACHE_NAME = CACHE_PREFIX + 'ad5e3733501c';
 const FILES = [
   './index.html', './manifest.webmanifest', './install.css', './install.js',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'
